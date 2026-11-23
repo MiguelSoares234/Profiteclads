@@ -1,19 +1,30 @@
 #include <stdio.h>
 
 int main() {
+    int aux[3],var[4];
+    var[0]=111;
+    var[1]=7;
+    var[2]=41;
+    var[3]=91;
+    int cont,tam;
+    cont = 0;
+    tam = 4; 
 
-    int AUX1,AUX2, contador
-        int var[3]
-    var[0] = 81
-    var[1] = 109
-    var[2] = 222
-while (contador != tamanho)
-{
-    auxl = var[contador]
-    auxz = var[contador +1]
-    ij (aux1 > aux2)
-    {var
-        
-    }    
+        while (cont!=tam) {
+
+        aux[1]=var[cont];
+        aux[2]=var[cont+1];
+        } 
+             if (aux[1]>aux[2]) {
+
+    var [cont]=aux[2];
+    var [cont+1]=aux[1];    
 }
+    cont++;
+    
+}
+printf("%d\n" ,var[01]);
+printf("%d\n" ,var[02]);
+printf("%d\n" ,var[03]);
+printf("%d\n" ,var[04]);
 }
